@@ -144,7 +144,7 @@ export function ContactForm({
           </h3>
           <p className="text-sm text-gray-600 max-w-md mx-auto leading-relaxed">
             Sayın <strong>{formData.name}</strong>, talebiniz e-posta ve teknik yetkili hattımıza iletildi.
-            En geç 1 iş saati içerisinde <strong>{formData.phone}</strong> numaranızdan sizinle iletişime geçeceğiz.
+            1 iş günü içerisinde belirttiğiniz numaradan size ulaşacağız.
           </p>
         </div>
 

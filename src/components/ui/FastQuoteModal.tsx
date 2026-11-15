@@ -61,7 +61,7 @@ export function FastQuoteModal() {
         <DialogHeader>
           <DialogTitle>Ücretsiz Keşif & Kapasite Analizi</DialogTitle>
           <DialogDescription>
-            İklimlendirme uzmanımız mekanınızı incelemek üzere en geç 1 saat içinde sizinle iletişime geçecektir.
+            İklimlendirme uzmanımız mekanınızı incelemek üzere en geç 1 iş günü içinde sizinle iletişime geçecektir.
           </DialogDescription>
         </DialogHeader>
 
