@@ -21,6 +21,9 @@ const otherProjects = allProjects.filter((p) => p.id !== project.id).slice(0, 3)
 
 function getRelatedService(p: typeof project) {
   const text = (p.data.systemType + ' ' + p.id + ' ' + p.data.summary).toLowerCase();
+  if (text.includes('santral') || text.includes('ahu') || text.includes('hijyenik') || text.includes('hks')) {
+    return { title: 'Klima Santrali (AHU) Servis & Bakım', url: '/hizmetler/klima-santrali-ahu-sistemleri/' };
+  }
   if (text.includes('vrf') || text.includes('vrv') || text.includes('city multi') || text.includes('merkezi')) {
     return { title: 'VRF Merkezi Sistem Projelendirme', url: '/hizmetler/vrf-merkezi-sistem-projelendirme/' };
   }
@@ -196,7 +199,7 @@ const structuredData = {
               >
                 <img
                   src={imgUrl}
-                  alt={`${project.data.title} - Montaj Detayı ${idx + 1}`}
+                  alt={`${project.data.title} - Saha Detayı ${idx + 1}`}
                   class="max-h-[220px] w-auto max-w-full rounded object-contain transition-transform duration-300 group-hover:scale-105"
                   loading="lazy"
                 />
