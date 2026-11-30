@@ -6,6 +6,7 @@ Kale İklimlendirme; ev, ofis, plaza, otel, fabrika ve ticari binalar için ikli
 
 ## Temel Hizmetlerimiz
 - [VRF Merkezi Sistem Projelendirme](https://www.kaleiklimlendirme.com.tr/hizmetler/vrf-merkezi-sistem-projelendirme/): Büyük yapılar, oteller ve iş merkezleri için tek dış üniteye bağlı çoklu iç ünite projelendirmesi, borulama hesabı ve devreye alma.
+- [Klima Santrali (AHU) Servis, Bakım & Kurulum](https://www.kaleiklimlendirme.com.tr/hizmetler/klima-santrali-ahu-sistemleri/): Hastane, otel, AVM ve sanayi tesisleri için hijyenik (HKS) ve merkezi klima santrali periyodik bakım, arıza onarım, mekanik revizyon ve devreye alma hizmetleri.
 - [Klima Satışı](https://www.kaleiklimlendirme.com.tr/hizmetler/klima-satisi/): Mekanın ısı kaybı ve kazanç analizine göre en doğru BTU ve kW kapasiteli inverter split ve ticari klimaların temini.
 - [Arıza, Bakım & Onarım Servisi](https://www.kaleiklimlendirme.com.tr/hizmetler/ariza-bakim-onarim/): 7/24 acil servis, gaz kaçağı tespiti, kimyasal hijyenik serpantin temizliği, kompresör ve elektronik kart revizyonu.
 - [Klima Altyapı Borulama](https://www.kaleiklimlendirme.com.tr/hizmetler/klima-altyapi/): İnşaat ve renovasyon aşamasındaki binalar için sıva altı bakır borulama, drenaj hattı ve sinyal kablolaması.

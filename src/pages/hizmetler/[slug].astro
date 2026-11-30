@@ -20,6 +20,9 @@ const allProjects = await getCollection('projects');
 const matchingProjects = allProjects
   .filter((p) => {
     const text = (p.data.systemType + ' ' + p.id + ' ' + p.data.summary).toLowerCase();
+    if (service.id === 'klima-santrali-ahu-sistemleri') {
+      return text.includes('santral') || text.includes('ahu') || text.includes('hijyenik') || text.includes('hks') || text.includes('merkezi');
+    }
     if (service.id === 'vrf-merkezi-sistem-projelendirme') {
       return text.includes('vrf') || text.includes('vrv') || text.includes('multi');
     }

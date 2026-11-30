@@ -4,7 +4,7 @@ import company from '@/data_files/company.json';
 import ContactForm from '@/components/ui/ContactForm.astro';
 import { getCollection } from 'astro:content';
 
-const rawServices = await getCollection('services');
+const rawServices = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
 const serviceOptions = rawServices.map((s) => ({
   id: s.id,
   title: s.data.title,
